@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aurora Mail Run — a dawn flight game</title>
+<style>
+  html, body { margin: 0; padding: 0; height: 100%; overflow: hidden; background: #1b2340; }
+  #sky { display: block; width: 100vw; height: 100vh; cursor: crosshair; }
+  .fallback { color: #f4e9d4; font-family: Georgia, serif; padding: 2rem; }
+</style>
+</head>
+<body>
+<canvas id="sky" aria-label="Aurora Mail Run flight game canvas"></canvas>
+<noscript><p class="fallback">Aurora Mail Run needs JavaScript: you fly a mail plane up a dawn coastline, thread the glowing rings, drop the mail, and land before the fuel runs dry.</p></noscript>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
